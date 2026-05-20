@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import csv; f=open\\(r'C:\\\\Users\\\\saeed\\\\Downloads\\\\Proyecto SI\\\\Proyecto SI\\\\housing_train.csv'\\); r=csv.reader\\(f\\); print\\(next\\(r\\)[:15]\\); f.close\\(\\)\")",
+      "Bash(python -c ' *)",
+      "PowerShell(Start-Process python -ArgumentList '\"C:\\\\Users\\\\saeed\\\\Downloads\\\\Proyecto SI\\\\Proyecto SI\\\\gui_estimador.py\"' -WindowStyle Normal)"
+    ]
+  }
+}
